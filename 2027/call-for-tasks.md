@@ -5,6 +5,8 @@ title: Call for Tasks
 
 ## Call for Tasks
 
+<p style="background-color: #e8f6f4; color: #165b56; border-left: 4px solid #147d78; padding: 0.85em 1em; border-radius: 4px;"><strong>Submission rules updated (20 December 2026):</strong> Please review the updated author information requirements and AI policy under <a href="#submission-process">Submission Process</a>.</p>
+
 The Southeast Asia Team Selection Test (SEATST) is an online IOI-like competition mainly for the South East Asia region. SEATST {{ page.year }} will be held on TBD. The scientific committee of SEATST invites everyone in the programming competitions community to submit tasks for the SEATST {{ page.year }} competition. Guidelines for tasks and instructions for submission are given below. 
 
 ## SEATST Competition Tasks
@@ -63,7 +65,7 @@ Task materials must be placed together in a single file (use .zip for multiple f
 
 In the submission email, please include each task author's Codeforces handle, if available, and a short paragraph describing their competitive programming background and experience (e.g., contest participation, achievements, or problem-setting experience).
 
-AI tools may be used to assist in task preparation, but submissions by fully autonomous AI agents are not permitted. The submission email must be written and sent by a human, and all task materials must be reviewed by a human before submission.
+<p style="background-color: #e8f6f4; color: #165b56; border-left: 4px solid #147d78; padding: 0.85em 1em; border-radius: 4px;">AI tools may be used to assist in task preparation, but submissions by fully autonomous AI agents are not permitted. The submission email must be written and sent by a human, and all task materials must be reviewed by a human before submission.</p>
 
 The submission deadline is <span style="color: red;">31 January 2027, 23:59 GMT+8</span>.
 
