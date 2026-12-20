@@ -65,7 +65,7 @@ Task materials must be placed together in a single file (use .zip for multiple f
 
 In the submission email, please include each task author's Codeforces handle, if available, and a short paragraph describing their competitive programming background and experience (e.g., contest participation, achievements, or problem-setting experience).
 
-<p style="background-color: #e8f6f4; color: #165b56; border-left: 4px solid #147d78; padding: 0.85em 1em; border-radius: 4px;">AI tools may be used to assist in task preparation, but submissions by fully autonomous AI agents are not permitted. The submission email must be written and sent by a human, and all task materials must be reviewed by a human before submission.</p>
+<p style="background-color: #e8f6f4; color: #165b56; border-left: 4px solid #147d78; padding: 0.85em 1em; border-radius: 4px;">AI tools may be used to assist in task preparation, but submissions by fully autonomous AI agents are not permitted. The submission email must be written and sent by a human, and all task materials must be reviewed by a human before submission. In particular, the Scientific Committee expects all correspondence to be conducted by a human.</p>
 
 The submission deadline is <span style="color: red;">31 January 2027, 23:59 GMT+8</span>.
 
