@@ -61,6 +61,10 @@ Submitted tasks, including the description and test cases, may be subject to mod
 
 Task materials must be placed together in a single file (use .zip for multiple files). Email to **sc.seatst@gmail.com** with **[Task Submission] - \<task title\>** as the subject and attach the task submission.
 
+In the submission email, please include each task author's Codeforces handle, if available, and a short paragraph describing their competitive programming background and experience (e.g., contest participation, achievements, or problem-setting experience).
+
+AI tools may be used to assist in task preparation, but submissions by fully autonomous AI agents are not permitted. The submission email must be written and sent by a human, and all task materials must be reviewed by a human before submission.
+
 The submission deadline is <span style="color: red;">31 January 2027, 23:59 GMT+8</span>.
 
 ## Task Selection Process
